@@ -55,3 +55,9 @@ color: white;
 .link-text:hover {
   opacity: 0.8;
 }
+
+/* Estilos para el botón de Google */
+.google-login-button {
+  display: flex;
+  justify-content: center;
+}
